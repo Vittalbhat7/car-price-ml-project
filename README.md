@@ -1,13 +1,13 @@
-# 🚗 Car Price Prediction ML Project
+# Car Price Prediction ML Project
 
 Machine Learning project to predict used car prices using Python and Scikit-learn.
 
 ---
 
-# 📌 Project Overview
+# Project Overview
 
 This project predicts the selling price of used cars using Machine Learning techniques.  
-The dataset was taken from Kaggle and analyzed using different visualization techniques before training the model.
+The dataset was taken from Kaggle and analyzed using various data visualization techniques before training the model.
 
 The complete workflow includes:
 
@@ -24,9 +24,9 @@ The complete workflow includes:
 
 ---
 
-#  📂 Project Structure
+# Project Structure
 
-
+```bash
 car-price-ml-project/
 │
 ├── app.py
@@ -35,74 +35,109 @@ car-price-ml-project/
 ├── data_analysis.ipynb
 ├── model_training.ipynb
 └── README.md
+```
 
+---
 
-Technologies Used
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Scikit-learn
-Data Analysis
+# Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
+
+---
+
+# Data Analysis
 
 Performed Exploratory Data Analysis (EDA) using:
 
-Heatmaps
-Scatter Plots
-Distribution Plots
-Correlation Analysis
-Price Comparison Graphs
+- Heatmaps
+- Scatter Plots
+- Distribution Plots
+- Correlation Analysis
+- Price Comparison Graphs
 
-These visualizations helped understand relationships between features and car prices.
+These visualizations helped in understanding the relationship between features and car prices.
 
-Machine Learning Workflow
-1️⃣ Data Preprocessing
+---
+
+# Machine Learning Workflow
+
+## 1. Data Preprocessing
 
 Handled categorical and numerical data separately.
 
 Applied:
 
-One Hot Encoding
-Feature Scaling
-2️⃣ Column Transformer
+- One Hot Encoding
+- Feature Scaling
 
-Used ColumnTransformer to preprocess different column types efficiently.
+## 2. Column Transformer
 
-3️⃣ Pipeline
+Used `ColumnTransformer` to preprocess different column types efficiently.
+
+## 3. Pipeline
 
 Created a Scikit-learn Pipeline to combine:
 
-Preprocessing
-Scaling
-Linear Regression Model
-4️⃣ Model Training
+- Preprocessing
+- Scaling
+- Linear Regression Model
+
+## 4. Model Training
 
 Used:
 
+```python
 LinearRegression()
+```
 
 for training the model.
 
-🚀 How to Run
-1️⃣ Clone Repository
+---
+
+# How to Run
+
+## 1. Clone the Repository
+
+```bash
 git clone https://github.com/Vittalbhat7/car-price-ml-project.git
-2️⃣ Install Requirements
+```
+
+## 2. Install Requirements
+
+```bash
 pip install pandas numpy matplotlib seaborn scikit-learn
-3️⃣ Run Jupyter Notebooks
+```
+
+## 3. Run Jupyter Notebooks
 
 Open:
 
-data_analysis.ipynb
-model_training.ipynb
-4️⃣ Run Application
+- `data_analysis.ipynb`
+- `model_training.ipynb`
+
+## 4. Run the Application
+
+```bash
 python app.py
-Dataset Credit
+```
 
-Dataset taken from Kaggle:
-CarDekho Used Car Dataset by Manish Kumar.
+---
 
-Author
+# Dataset Credit
 
-Vittal Bhat
+Dataset taken from Kaggle:  
+**CarDekho Used Car Dataset** by Manish Kumar.
+
+---
+
+# Author
+
+**Vittal Bhat**  
 BMS College of Engineering (BMSCE)
+
+---
